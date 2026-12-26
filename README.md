@@ -1,6 +1,6 @@
 # AKIO HIRAYAMA
 
-Founded a company at 20. 15 years of experience managing my own investments.
+Representative Director of EXAM INVESTMENT (Dubai). Writes about cross-border business, asset ownership and custody, decision records, and the responsible use of AI. https://akiohirayama.com/en/
 I build and run my personal website, [akiohirayama.com](https://akiohirayama.com/), in nine languages with ChatGPT/Codex and Claude: site building, multilingual work, design comparison, display checks and handoffs between AIs.
 
 I write in English about making work across multiple AIs **approvable, checkable and traceable**.
